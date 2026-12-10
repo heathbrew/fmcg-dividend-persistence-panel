@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Replication package: dividend persistence and cash-flow drivers in Indian personal-care and dairy firms"
+type: dataset
+authors:
+  - family-names: "Ayushman"
+    affiliation: "International Management Institute (IMI) Bhubaneswar"
+repository-code: "https://github.com/heathbrew/fmcg-dividend-persistence-panel"
+license: MIT
+date-released: "2026-12-10"
+keywords:
+  - dividend policy
+  - payout persistence
+  - Tobit
+  - panel data
+  - wild cluster bootstrap
+  - Indian FMCG
+  - cash conversion cycle
+preferred-citation:
+  type: article
+  title: "Dividend Persistence and Cash-Flow Drivers in Indian Personal-Care and Dairy Firms: Evidence from Ten-Year Panels"
+  authors:
+    - family-names: "Ayushman"
+  year: 2026
