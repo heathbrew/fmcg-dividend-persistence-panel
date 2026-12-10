@@ -3,7 +3,7 @@
 [![Python](https://img.shields.io/badge/python-3.10-blue)](requirements.txt)
 [![Licence: MIT](https://img.shields.io/badge/licence-MIT-green)](LICENSE)
 
-Replication package for the conference paper *Dividend Persistence and Cash-Flow Drivers in Indian Personal-Care and Dairy Firms: Evidence from Ten-Year Panels* (Ayushman, IMI Bhubaneswar, 2026). The paper is in [`docs/`](docs/).
+Replication package for the conference paper *Dividend Persistence and Cash-Flow Drivers in Indian Personal-Care and Dairy Firms: Evidence from Ten-Year Panels* (Ayushman, IMI Bhubaneswar, 2026). The paper will be linked here once it is published.
 
 Everything needed to reproduce every number in the paper is here: the compiled panel, the executed notebook, the result tables and the figures. Re-running the notebook on a clean environment reproduces the stored outputs exactly (checked: all 9,236 characters of printed output identical).
 
@@ -51,7 +51,6 @@ The dairy cash-flow link is borderline: it is negative in every leave-one-compan
 │   ├── Extended_Dataset_Personal_Care.xlsx   panel + Coverage + Notes sheets
 │   └── Extended_Panel_Both_Sectors.csv       both panels, one CSV (243 rows, 26 columns)
 ├── figures_ext/                         six figures used in the notebook and paper
-├── docs/                                the paper (PDF)
 ├── scripts/
 │   ├── verify_data.py                   integrity checks on the panel
 │   └── run_notebook.py                  headless re-execution of the notebook
